@@ -232,8 +232,7 @@ export default function Footer() {
           <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-right">
 
             <p className="text-xs leading-7 text-white/45">
-              © {new Date().getFullYear()} SADAF TRADING
-              . تمامی حقوق محفوظ است.
+              © 2026 SADAF TRADING 
             </p>
 
             <p className="text-xs text-white/45">
